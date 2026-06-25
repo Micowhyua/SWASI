@@ -1,0 +1,17 @@
+# Node dependencies
+**/node_modules/
+
+# Next.js build
+**/.next/
+**/out/
+
+# Expo / React Native build
+**/.expo/
+**/.eas/
+
+# Environment variables / API keys
+**/.env
+**/.env*.local
+
+# OS files
+**/.DS_Store
